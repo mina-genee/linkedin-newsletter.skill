@@ -6,6 +6,8 @@ import re
 from playwright.sync_api import sync_playwright
 from bs4 import BeautifulSoup
 
+import utils.transport
+import utils.session
 def main():
     if len(sys.argv) < 2:
         print("Usage: python fetch_and_extract_posts.py <browser_data_dir>")
